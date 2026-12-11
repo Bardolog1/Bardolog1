@@ -5,11 +5,11 @@
 <img src="profile-kit/about.svg" alt="About Libardo Lozano" width="100%">
 
 <p align="center">
-  <a href="mailto:liloga.dev@gmail.com"><img src="profile-kit/chip-email.svg" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/bardolog1/"><img src="profile-kit/chip-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://liloga.netlify.app/"><img src="profile-kit/chip-portfolio.svg" alt="Portfolio"></a>
-  <a href="https://wa.me/573058629345"><img src="profile-kit/chip-whatsapp.svg" alt="WhatsApp"></a>
-  <a href="https://t.me/bardolog1/"><img src="profile-kit/chip-telegram.svg" alt="Telegram"></a>
+  <a href="mailto:liloga.dev@gmail.com"><img src="profile-kit/chip-email.svg" alt="Email" height="36"></a>
+  <a href="https://www.linkedin.com/in/bardolog1/"><img src="profile-kit/chip-linkedin.svg" alt="LinkedIn" height="36"></a>
+  <a href="https://liloga.netlify.app/"><img src="profile-kit/chip-portfolio.svg" alt="Portfolio" height="36"></a>
+  <a href="https://wa.me/573058629345"><img src="profile-kit/chip-whatsapp.svg" alt="WhatsApp" height="36"></a>
+  <a href="https://t.me/bardolog1/"><img src="profile-kit/chip-telegram.svg" alt="Telegram" height="36"></a>
 </p>
 
 <img src="profile-kit/stack.svg" alt="Technology stack" width="100%">
@@ -36,10 +36,10 @@
 <img src="profile-kit/certifications.svg" alt="Certifications" width="100%">
 
 <p align="center">
-  <a href="https://www.credly.com/users/libardo-lozano/badges/credly"><img src="profile-kit/chip-credly.svg" alt="Credly"></a>
-  <a href="https://www.coursera.org/account/accomplishments/specialization/28XN9Q6U55UA"><img src="profile-kit/chip-coursera.svg" alt="Coursera"></a>
-  <a href="https://www.skills.google/public_profiles/c6de2fd2-4a49-4940-8bca-13a8620d8857"><img src="profile-kit/chip-google.svg" alt="Google Skills"></a>
-  <a href="https://platzi.com/p/lilozanoga/"><img src="profile-kit/chip-platzi.svg" alt="Platzi"></a>
+  <a href="https://www.credly.com/users/libardo-lozano/badges/credly"><img src="profile-kit/chip-credly.svg" alt="Credly" height="36"></a>
+  <a href="https://www.coursera.org/account/accomplishments/specialization/28XN9Q6U55UA"><img src="profile-kit/chip-coursera.svg" alt="Coursera" height="36"></a>
+  <a href="https://www.skills.google/public_profiles/c6de2fd2-4a49-4940-8bca-13a8620d8857"><img src="profile-kit/chip-google.svg" alt="Google Skills" height="36"></a>
+  <a href="https://platzi.com/p/lilozanoga/"><img src="profile-kit/chip-platzi.svg" alt="Platzi" height="36"></a>
 </p>
 
 <p align="center">Open to Senior Backend, Tech Lead and software architecture opportunities.<br>Medellín and Bogotá, Colombia. Open to relocation. EU work permit holder (work visa, not citizenship).</p>
