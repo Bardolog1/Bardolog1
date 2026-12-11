@@ -17,7 +17,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Bardolog1/profile-kit@main
+      - uses: actions/checkout@v4
+        with:
+          repository: Bardolog1/profile-kit
+          ref: main
+          token: ${{ secrets.GH_APIKEY_2 }}
+          path: .profile-kit
+          persist-credentials: false
+
+      - uses: ./.profile-kit
         with:
           token: ${{ secrets.GH_APIKEY_2 }}
 
