@@ -1,0 +1,20 @@
+[
+  { "name": "APX Expert (BBVA Extended Java Backend)", "issuer": "Net4skills", "year": 2026 },
+  { "name": "Microservices with Spring Cloud & Apache Kafka", "year": 2026 },
+  { "name": "Full Stack Enterprise: Spring Boot 4 + Angular 21", "issuer": "Udemy", "year": 2026 },
+  { "name": "Python Essentials 2", "issuer": "Cisco", "year": 2025 },
+  { "name": "Python Essentials 1", "issuer": "Cisco", "year": 2025 },
+  { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "year": 2024 },
+  { "name": "IBM Mainframe Developer Specialization", "issuer": "Coursera / IBM", "year": 2024 },
+  { "name": "Introduction to Enterprise Computing", "issuer": "Coursera / IBM", "year": 2024 },
+  { "name": "Clean / Hexagonal Architecture", "issuer": "Platzi", "year": 2024 },
+  { "name": "Professional DevOps (Docker, Jenkins)", "issuer": "Platzi", "year": 2024 },
+  { "name": "Java Spring Security + Spring Data JPA", "issuer": "Platzi", "year": 2024 },
+  { "name": "Cybersecurity Awareness Learner 2025", "issuer": "Certiprof", "year": 2024 },
+  { "name": "Java Fundamentals", "issuer": "Oracle", "year": 2023 },
+  { "name": "SC-100 Microsoft Cybersecurity Architect", "issuer": "Microsoft", "year": 2023 },
+  { "name": "AI-050: Developing Generative AI Solutions with Azure", "issuer": "Microsoft", "year": 2023 },
+  { "name": "Scrum Foundation Professional (SFP™)", "issuer": "Certiprof", "year": 2023 },
+  { "name": "Lifelong Learning", "issuer": "Certiprof", "year": 2023 },
+  { "name": "Introduction to Cybersecurity", "issuer": "Cisco", "year": 2023 }
+]
