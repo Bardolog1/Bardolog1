@@ -1,0 +1,44 @@
+name: Update profile
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-stats-update
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: Bardolog1/profile-kit
+          ref: main
+          token: ${{ secrets.GH_APIKEY_2 }}
+          path: .profile-kit
+          persist-credentials: false
+
+      - uses: ./.profile-kit
+        with:
+          token: ${{ secrets.GH_APIKEY_2 }}
+
+      - name: Commit updated cards
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "Libardo Lozano (Bot)"
+          git config user.email "lilozanoga@unal.edu.co"
+          git add -A profile-kit
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: update profile cards"
+          git pull --rebase origin main
+          git push origin HEAD:main
