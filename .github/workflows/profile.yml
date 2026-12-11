@@ -29,6 +29,12 @@ jobs:
         with:
           token: ${{ secrets.GH_APIKEY_2 }}
 
+      - uses: ./.profile-kit
+        with:
+          token: ${{ secrets.GH_APIKEY_2 }}
+          config: profile-kit.es.json
+          output: profile-kit/es
+
       - name: Commit updated cards
         if: ${{ !cancelled() }}
         run: |

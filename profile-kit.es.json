@@ -1,0 +1,198 @@
+{
+  "language": "es",
+  "texts": {
+    "name": "Libardo Lozano",
+    "role": "Desarrollador Backend Senior → Tech Lead",
+    "specialty": "Java · Spring · sistemas distribuidos · banca",
+    "bio": "Más de 8 años en plataformas empresariales de misión crítica, 4 de ellos en banca (CGI, BBVA Colombia). Java, Spring, microservicios, sistemas orientados a eventos y diseño hexagonal. Stack BBVA (APX, ASO, CELLS), ISO 20022 / CAMT.053, Bre-B y Redeban."
+  },
+  "photo": "images/libardo-perfil.jpeg",
+  "stack": [
+    {
+      "area": "BACKEND",
+      "items": [
+        {
+          "icon": "java",
+          "label": "Java"
+        },
+        {
+          "icon": "spring",
+          "label": "Spring Boot"
+        },
+        {
+          "label": "Spring Security"
+        },
+        {
+          "label": "Spring Modulith"
+        },
+        {
+          "icon": "apachekafka",
+          "label": "Kafka"
+        },
+        {
+          "icon": "rabbitmq",
+          "label": "RabbitMQ"
+        },
+        {
+          "icon": "postgresql",
+          "label": "PostgreSQL"
+        },
+        {
+          "icon": "redis",
+          "label": "Redis"
+        },
+        {
+          "icon": "apachemaven",
+          "label": "Maven"
+        },
+        {
+          "icon": "gradle",
+          "label": "Gradle"
+        },
+        {
+          "label": "COBOL"
+        },
+        {
+          "label": "Mainframe"
+        },
+        {
+          "label": "ISO 20022"
+        }
+      ]
+    },
+    {
+      "area": "FRONTEND",
+      "items": [
+        {
+          "icon": "react",
+          "label": "React"
+        },
+        {
+          "icon": "angular",
+          "label": "Angular"
+        },
+        {
+          "icon": "lit",
+          "label": "Lit"
+        },
+        {
+          "icon": "polymerproject",
+          "label": "Polymer"
+        },
+        {
+          "icon": "html5",
+          "label": "HTML"
+        },
+        {
+          "icon": "css",
+          "label": "CSS"
+        },
+        {
+          "icon": "typescript",
+          "label": "TypeScript"
+        },
+        {
+          "icon": "javascript",
+          "label": "JavaScript"
+        }
+      ]
+    },
+    {
+      "area": "CLOUD Y DEVOPS",
+      "items": [
+        {
+          "icon": "amazonwebservices",
+          "label": "AWS"
+        },
+        {
+          "icon": "kubernetes",
+          "label": "Kubernetes"
+        },
+        {
+          "icon": "docker",
+          "label": "Docker"
+        },
+        {
+          "icon": "git",
+          "label": "Git"
+        },
+        {
+          "icon": "githubactions",
+          "label": "GitHub Actions"
+        },
+        {
+          "icon": "jenkins",
+          "label": "Jenkins"
+        },
+        {
+          "icon": "linux",
+          "label": "Linux"
+        },
+        {
+          "icon": "gnubash",
+          "label": "Bash"
+        },
+        {
+          "icon": "sonarqube",
+          "label": "SonarQube"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "email",
+      "label": "Correo",
+      "icon": "gmail",
+      "url": "mailto:liloga.dev@gmail.com"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/bardolog1/"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portafolio",
+      "icon": "netlify",
+      "url": "https://liloga.netlify.app/"
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp",
+      "icon": "whatsapp",
+      "url": "https://wa.me/573058629345"
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "icon": "telegram",
+      "url": "https://t.me/bardolog1/"
+    },
+    {
+      "id": "credly",
+      "label": "Credly",
+      "icon": "credly",
+      "url": "https://www.credly.com/users/libardo-lozano/badges/credly"
+    },
+    {
+      "id": "coursera",
+      "label": "Coursera",
+      "icon": "coursera",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/28XN9Q6U55UA"
+    },
+    {
+      "id": "google",
+      "label": "Google Skills",
+      "icon": "google",
+      "url": "https://www.skills.google/public_profiles/c6de2fd2-4a49-4940-8bca-13a8620d8857"
+    },
+    {
+      "id": "platzi",
+      "label": "Platzi",
+      "icon": "platzi",
+      "url": "https://platzi.com/p/lilozanoga/"
+    }
+  ]
+}
